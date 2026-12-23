@@ -1,0 +1,23 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Angular
+rag-ui/node_modules/
+rag-ui/dist/
+rag-ui/.angular/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+
+# Personal study files
+*.pdf
+
+ .vscode/

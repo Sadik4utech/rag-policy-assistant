@@ -1,0 +1,7 @@
+<h1>Policy Assistant</h1>
+<input #box placeholder="Ask a question" />
+<button (click)="ask(box.value)">Ask</button>
+<p>{{ answer() }}</p>
+@if (source()) {
+  <p>Source: {{ source() }}</p>
+}
